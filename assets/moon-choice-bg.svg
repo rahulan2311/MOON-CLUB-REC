@@ -1,0 +1,50 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#040915"/>
+  <ellipse cx="800" cy="460" rx="260" ry="340" fill="url(#cloak)"/>
+  <ellipse cx="800" cy="360" rx="120" ry="120" fill="url(#head)"/>
+  <path d="M640 955C649 798 700 684 800 684C900 684 951 798 960 955H640Z" fill="url(#body)"/>
+  <path d="M445 640C524 577 611 572 694 622L557 768C486 745 430 694 445 640Z" fill="url(#leftHand)"/>
+  <path d="M1155 640C1076 577 989 572 906 622L1043 768C1114 745 1170 694 1155 640Z" fill="url(#rightHand)"/>
+  <circle cx="520" cy="725" r="128" fill="url(#blueGlow)" fill-opacity="0.95"/>
+  <circle cx="1080" cy="725" r="128" fill="url(#redGlow)" fill-opacity="0.95"/>
+  <circle cx="520" cy="725" r="46" fill="#7FDBFF"/>
+  <circle cx="1080" cy="725" r="46" fill="#FF668B"/>
+  <g opacity="0.3">
+    <circle cx="190" cy="134" r="2" fill="white"/>
+    <circle cx="350" cy="74" r="3" fill="white"/>
+    <circle cx="510" cy="168" r="2" fill="white"/>
+    <circle cx="1220" cy="134" r="2" fill="white"/>
+    <circle cx="1390" cy="104" r="3" fill="white"/>
+    <circle cx="1480" cy="188" r="2" fill="white"/>
+  </g>
+  <defs>
+    <radialGradient id="cloak" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 360) rotate(90) scale(400 300)">
+      <stop stop-color="#1F2B44"/>
+      <stop offset="1" stop-color="#050A14"/>
+    </radialGradient>
+    <radialGradient id="head" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 340) rotate(90) scale(120)">
+      <stop stop-color="#2A344D"/>
+      <stop offset="1" stop-color="#070D18"/>
+    </radialGradient>
+    <linearGradient id="body" x1="800" y1="684" x2="800" y2="955" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2236"/>
+      <stop offset="1" stop-color="#050A14"/>
+    </linearGradient>
+    <linearGradient id="leftHand" x1="445" y1="630" x2="694" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#243047"/>
+      <stop offset="1" stop-color="#0A0F1B"/>
+    </linearGradient>
+    <linearGradient id="rightHand" x1="1155" y1="630" x2="906" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#243047"/>
+      <stop offset="1" stop-color="#0A0F1B"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 725) rotate(90) scale(128)">
+      <stop stop-color="#7FDBFF"/>
+      <stop offset="1" stop-color="#0B51FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 725) rotate(90) scale(128)">
+      <stop stop-color="#FF6B8A"/>
+      <stop offset="1" stop-color="#FF174E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
