@@ -5,7 +5,7 @@ if (moonPortal) {
     document.body.classList.add("portal-zoom");
     window.setTimeout(() => {
       window.location.href = "choose-path.html";
-    }, 1100);
+    }, 1650);
   });
 
   const updateMoonParallax = () => {
@@ -35,16 +35,3 @@ choiceCards.forEach((card) => {
     card.style.transform = "";
   });
 });
-
-if (document.body.classList.contains("page-choice")) {
-  const background = document.querySelector(".choice-background");
-
-  const updateChoiceParallax = () => {
-    if (!background) return;
-    const y = window.scrollY * -0.08;
-    background.style.transform = `translateY(${y}px) scale(1.04)`;
-  };
-
-  updateChoiceParallax();
-  window.addEventListener("scroll", updateChoiceParallax, { passive: true });
-}
